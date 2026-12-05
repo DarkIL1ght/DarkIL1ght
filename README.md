@@ -4,6 +4,7 @@
 
 <details><summary><code>&lt;certificates/&gt;</code></summary>
 
+- [AI Literacy](https://www.credly.com/badges/2eac2387-9ada-41b0-9209-40b3294dbd6b) · IBM, 2026
 - From Prompt to Validated Output: Structured Data from Bedrock in Python · AWS, 2026
 - Foundations of Prompt Engineering · AWS, 2026
 - [Programming with Google Go, specialization](https://www.coursera.org/verify/specialization/9MQA7SGZYLSR) · UC Irvine, 2026
