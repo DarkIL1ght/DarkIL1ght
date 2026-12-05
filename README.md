@@ -1,6 +1,6 @@
 <a href="https://me.130-61-149-209.sslip.io/en/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/header.svg"/><img src="assets/light/header.svg" alt="DARHAN SEMIYATOV, GO BACKEND &amp; AI ENGINEER. ALMATY, KZ  ·  GO @ QAZCODE / BEELINE  ·  OPEN TO ROLES FROM 2027. Now: Math-Lingo — maths trainer for kids, live pilot; Tropa — places &amp; meetups map, live; IELTS scorer — my own DeBERTa scoring model; M094 Diploma — team of 4, I lead the infra" width="100%"/></picture></a>
 
-<p align="center"><code><a href="https://me.130-61-149-209.sslip.io/en/">Portfolio</a></code> · <code><a href="https://www.linkedin.com/in/darhan-semiyatov-a5171b3a8">LinkedIn</a></code> · <code><a href="https://t.me/DarkIL1ght">Telegram</a></code> · <code><a href="mailto:semiatov@mail.ru">Email</a></code></p>
+<p align="center"><code><a href="https://me.130-61-149-209.sslip.io/en/">Portfolio</a></code> · <code><a href="https://www.linkedin.com/in/darhan-semiyatov-a5171b3a8">LinkedIn</a></code> · <code><a href="https://t.me/DarkIL1ght">Telegram</a></code> · <code><a href="mailto:darhansemyatov1@gmail.com">Email</a></code></p>
 
 <details><summary><code>&lt;certificates/&gt;</code></summary>
 

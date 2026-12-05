@@ -43,7 +43,7 @@ LINKS = [
     ("Portfolio", SITE),
     ("LinkedIn", "https://www.linkedin.com/in/darhan-semiyatov-a5171b3a8"),
     ("Telegram", "https://t.me/DarkIL1ght"),
-    ("Email", "mailto:semiatov@mail.ru"),
+    ("Email", "mailto:darhansemyatov1@gmail.com"),
 ]
 
 # ------------------------------------------------------------------ STYLE ---
