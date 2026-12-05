@@ -30,6 +30,7 @@ NOW = [
 ]
 # Certificates: (title, issuer, year, verify link or "").
 CERTS = [
+    ("From Prompt to Validated Output: Structured Data from Bedrock in Python", "AWS", "2026", ""),
     ("Foundations of Prompt Engineering", "AWS", "2026", ""),
     ("Programming with Google Go, specialization", "UC Irvine", "2026",
      "https://www.coursera.org/verify/specialization/9MQA7SGZYLSR"),

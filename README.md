@@ -4,6 +4,7 @@
 
 <details><summary><code>&lt;certificates/&gt;</code></summary>
 
+- From Prompt to Validated Output: Structured Data from Bedrock in Python · AWS, 2026
 - Foundations of Prompt Engineering · AWS, 2026
 - [Programming with Google Go, specialization](https://www.coursera.org/verify/specialization/9MQA7SGZYLSR) · UC Irvine, 2026
 - [Database Design and Basic SQL in PostgreSQL](https://www.coursera.org/verify/DK0FKD0VIXKZ) · University of Michigan, 2026
