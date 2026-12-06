@@ -30,6 +30,7 @@ NOW = [
 ]
 # Certificates: (title, issuer, year, verify link or "").
 CERTS = [
+    ("Getting Started with Generative AI", "IBM", "2026", "https://www.credly.com/badges/80a835f7-65f0-46c1-a9e2-11278651d72d"),
     ("AI Literacy", "IBM", "2026", "https://www.credly.com/badges/2eac2387-9ada-41b0-9209-40b3294dbd6b"),
     ("From Prompt to Validated Output: Structured Data from Bedrock in Python", "AWS", "2026", ""),
     ("Foundations of Prompt Engineering", "AWS", "2026", ""),
